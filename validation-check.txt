@@ -1,1 +1,3 @@
 Initial validation check for GitHub test plan evidence.
+Traceability update for REQ-GH-001.
+Evidence covers branch, commit, pull request, merge and rollback/revert.
